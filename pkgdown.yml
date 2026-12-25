@@ -2,7 +2,7 @@ pandoc: 3.8.3
 pkgdown: 2.2.1
 pkgdown_sha: ~
 articles: {}
-last_built: 2026-12-25T00:48Z
+last_built: 2026-12-25T00:50Z
 urls:
   reference: https://danielvartan.github.io/plotr/reference
   article: https://danielvartan.github.io/plotr/articles
