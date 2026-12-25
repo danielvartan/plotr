@@ -1,5 +1,8 @@
 # plotr
 
+> \[!WARNING\] This project has been abandoned and is no longer
+> maintained. The repository remains public for reference only.
+
 ## Overview
 
 `plotr` is an R package designed to provide quick and easy access to
@@ -11,6 +14,7 @@ You can install `plotr` using the
 [`remotes`](https://github.com/r-lib/remotes) package:
 
 ``` r
+
 remotes::install_github("danielvartan/plotr")
 ```
 
