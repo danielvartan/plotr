@@ -6,7 +6,7 @@
 cff-version: 1.2.0
 message: 'To cite package "plotr" in publications use:'
 type: software
-license: MIT
+license: GPL-3.0-or-later
 title: 'plotr: Plots Made Easy'
 version: 0.0.0.9000
 identifiers:
